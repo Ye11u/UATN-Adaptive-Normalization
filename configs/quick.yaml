@@ -1,0 +1,33 @@
+experiment:
+  seeds: [11]
+  device: cpu
+  num_threads: 4
+data:
+  root: ./data
+  cifar10c_root: null  # e.g. ./data/CIFAR-10-C; null uses synthetic shifts
+  download: true
+model:
+  width: 16
+  num_classes: 10
+  checkpoint: ./checkpoints/small_cnn_quick_seed_{seed}.pt
+training:
+  epochs: 3
+  batch_size: 128
+  lr: 0.05
+  max_samples: 10000
+normalization:
+  fixed_alpha: 0.5
+  shift_tau: 1.0
+  batch_reference: 16.0
+  uncertainty_mix: 0.5
+  alpha_max: 1.0
+evaluation:
+  corruptions: [gaussian_noise, brightness]
+  severities: [3, 5]
+  batch_sizes: [1, 4]
+  stream_dirichlet_alpha: [balanced, 0.1]
+  stream_chunk_size: 64
+  methods: [source, tbn, fixed, shift_only, uncertainty_aware]
+  max_samples: 500
+  output_csv: ./results/quick_results.csv
+

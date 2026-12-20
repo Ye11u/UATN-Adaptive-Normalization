@@ -1,0 +1,29 @@
+experiment:
+  seeds: [11, 22, 33]
+  device: cpu
+  num_threads: 4
+data:
+  dataset: neu
+  archive: ./data/NEU-CLS-64.zip
+model:
+  width: 12
+  num_classes: 6
+  checkpoint: ./checkpoints/neu_seed_{seed}.pt
+training:
+  epochs: 12
+  batch_size: 64
+  lr: 0.05
+normalization:
+  fixed_alpha: 0.5
+  shift_tau: 1.0
+  batch_reference: 16.0
+  uncertainty_mix: 0.5
+  alpha_max: 1.0
+evaluation:
+  corruptions: [clean, gaussian_noise, brightness]
+  severities: [3, 5]
+  batch_sizes: [1, 4]
+  stream_dirichlet_alpha: [balanced, 0.1]
+  stream_chunk_size: 64
+  methods: [source, tbn, fixed, shift_only, uncertainty_aware, bias_variance, tema]
+  output_csv: ./results/neu_pilot.csv

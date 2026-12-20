@@ -1,0 +1,26 @@
+{
+  "calibration_data": "NEU source-side clean training split; labels unused",
+  "batch_size": 1,
+  "rolling_window": 32,
+  "percentile": 95.0,
+  "n_layer_scores": 24300,
+  "threshold": 0.5404796361923214,
+  "mean": 0.3201561157227544,
+  "per_seed": {
+    "11": {
+      "n_layer_scores": 8100,
+      "mean": 0.3287209891905019,
+      "p95": 0.5660968840122222
+    },
+    "22": {
+      "n_layer_scores": 8100,
+      "mean": 0.30587777629310703,
+      "p95": 0.5461294054985038
+    },
+    "33": {
+      "n_layer_scores": 8100,
+      "mean": 0.32586958168465413,
+      "p95": 0.5162494868040084
+    }
+  }
+}

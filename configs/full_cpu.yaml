@@ -1,0 +1,39 @@
+experiment:
+  # Confirmatory inference requires independent paired seeds; do not tune on these.
+  seeds: [101, 202, 303, 404, 505, 606]
+  device: cpu
+  num_threads: 4
+data:
+  root: ./data
+  cifar10c_root: ./data/CIFAR-10-C
+  download: true
+model:
+  width: 32
+  num_classes: 10
+  checkpoint: ./checkpoints/small_cnn_full_seed_{seed}.pt
+training:
+  epochs: 30
+  batch_size: 128
+  lr: 0.05
+  max_samples: null
+normalization:
+  # Freeze these after a small pilot on separate conditions/seeds.
+  fixed_alpha: 0.5
+  shift_tau: 1.0
+  batch_reference: 16.0
+  uncertainty_mix: 0.5
+  alpha_max: 1.0
+ttn:
+  samples: 1024
+  epochs: 30
+  batch_size: 200
+evaluation:
+  corruptions: [gaussian_noise, brightness, contrast, motion_blur]
+  severities: [1, 3, 5]
+  batch_sizes: [1, 4, 16]
+  stream_dirichlet_alpha: [balanced, 1.0, 0.1]
+  stream_chunk_size: 64
+  methods: [source, tbn, fixed, shift_only, uncertainty_aware, bias_variance, tema, ttn]
+  max_samples: 2000
+  output_csv: ./results/full_results.csv
+

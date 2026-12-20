@@ -1,0 +1,40 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Original data archives / unpacked datasets; keep documentation
+/data/*
+!/data/README.md
+
+# Reproduction outputs (published research results are tracked in results/)
+/reproduced/
+/outputs/
+*.log
+
+# Keep only the existing research checkpoints explicitly included
+/checkpoints/*
+!/checkpoints/digits_seed_11.pt
+!/checkpoints/digits_seed_22.pt
+!/checkpoints/digits_seed_33.pt
+!/checkpoints/neu_seed_11.pt
+!/checkpoints/neu_seed_22.pt
+!/checkpoints/neu_seed_33.pt
+!/checkpoints/small_cnn_quick_seed_11.pt
+
+# Local settings and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
