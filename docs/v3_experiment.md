@@ -39,9 +39,9 @@ V3는 v2 대비 clean B=1을 +5.63%p 회복해 Source BN과 v1에 가까워졌�
 
 Gate 개방률은 clean B=1 balanced에서 7.14%, 전체 corrupted에서 17.22%, corrupted B=1에서 21.40%였다. Clean과 corrupted 사이의 차이는 예상 방향이지만, source 95th-percentile threshold가 손상 조건에서도 너무 많은 층을 닫았다. Gate가 닫힌 앞쪽 층의 출력이 뒤쪽 층 shift에도 영향을 주므로, v3의 관측 shift score는 v2와 직접 같은 분포로 해석하지 않는다.
 
-![핵심 분포 꼬리 비교](results/uatn_v3_neu_tail.png)
+![핵심 분포 꼬리 비교](../results/uatn_v3_neu_tail.png)
 
-![Clean과 손상 평균 비교](results/uatn_v3_clean_vs_corrupted.png)
+![Clean과 손상 평균 비교](../results/uatn_v3_clean_vs_corrupted.png)
 
 ## 5. 해석과 한계
 

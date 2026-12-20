@@ -48,7 +48,7 @@ UATN-v2는 기존 UATN 대비 손상 조건 평균 +1.76%p, 하위 10% +1.40%p, 
 
 다만 clean B=1 balanced stream에서는 UATN-v2가 87.04%로 기존 UATN 93.56%보다 낮았다. rolling 신뢰도가 높아지면 손상이 없는 경우에도 불필요한 테스트 통계 반영이 늘 수 있다는 trade-off다.
 
-![NEU UATN-v2 비교](results/uatn_v2_neu_tail.png)
+![NEU UATN-v2 비교](../results/uatn_v2_neu_tail.png)
 
 ## 6. CIFAR-10-C 실행 여부
 

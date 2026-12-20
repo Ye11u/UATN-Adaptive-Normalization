@@ -8,9 +8,8 @@ __pycache__/
 venv/
 env/
 
-# Original data archives / unpacked datasets; keep documentation
-/data/*
-!/data/README.md
+# Original data archives / unpacked datasets
+/data/
 
 # Reproduction outputs (published research results are tracked in results/)
 /reproduced/
